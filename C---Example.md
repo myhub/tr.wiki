@@ -1,4 +1,7 @@
-<pre>
+`// c_api.cpp : 此文件包含 "main" 函数。程序执行将在此处开始并结束。
+//
+
+#include "pch.h"
 #include <iostream>
 #include <Windows.h>
 #include <tchar.h>
@@ -6,6 +9,7 @@
 typedef int(*tr_init_p)(void);
 int main()
 {
+	
 	SetCurrentDirectory(_T("D:\\OCR\\example-app1\\c_api\\c_api\\x64\\Release\\tr"));
 	HINSTANCE hDLL = LoadLibrary(_T("libtr.dll"));
 	if (hDLL == NULL) {
@@ -16,5 +20,4 @@ int main()
 	int ret = tr_init();
 	printf("ret %d\n", ret);
 }
-
-</pre>
+`
