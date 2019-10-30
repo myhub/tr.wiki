@@ -23,3 +23,11 @@
 **int ndim:** 图片维度<br>
 #### 返回值
 **int:** 文本长度<br>
+
+## tr_read_float
+读取结果
+#### 参数说明
+**float * buf:** 缓存区<br>
+**int flag:** 内容编号<br>
+#### 返回值
+**int:** 字节数<br>
