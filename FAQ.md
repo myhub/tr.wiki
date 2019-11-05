@@ -10,3 +10,7 @@ apt-get install libsm6
 apt-get install libxrender1
 apt-get install libxext-dev
 </pre>
+
+### CPU版本运行速度慢
+确保系统安装了MK-DNN<br>
+https://cloud.tencent.com/developer/article/1358226 
